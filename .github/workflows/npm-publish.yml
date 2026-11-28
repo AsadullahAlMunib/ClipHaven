@@ -2,7 +2,13 @@ name: Publish to npm & GitHub Packages (@asadullahalmunib/cliphaven)
 
 on:
   release:
-    types: [released]
+    types: [published, released]
+  workflow_dispatch:
+    inputs:
+      tag_name:
+        description: "Stable release tag to publish (e.g. v3.4.0)"
+        required: true
+        default: "v3.4.0"
 
 permissions:
   contents: read
@@ -12,7 +18,7 @@ permissions:
 jobs:
   publish-npm:
     name: Publish Stable GitHub Release to npm & GitHub Packages
-    if: github.event.release.draft == false && github.event.release.prerelease == false
+    if: github.event_name == 'workflow_dispatch' || (github.event.release.draft == false && github.event.release.prerelease == false)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -20,7 +26,7 @@ jobs:
       - name: Validate Stable Release Tag
         id: gate
         env:
-          REL_TAG: ${{ github.event.release.tag_name }}
+          REL_TAG: ${{ inputs.tag_name || github.event.release.tag_name }}
           HAS_NPM_TOKEN: ${{ secrets.NPM_TOKEN != '' }}
         run: |
           if [[ "$REL_TAG" =~ ^[vV]([0-9]+\.[0-9]+\.[0-9]+)$ ]]; then
