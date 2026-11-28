@@ -77,6 +77,53 @@
       --color-brand-900: #134e4a;
       --color-brand-950: #042f2e;
     }
+  
+    /* Keep Quick Downloads cards strictly responsive & MB/download pill compact */
+    .dl-card {
+      min-width: 0;
+    }
+    .os-badge {
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    a[data-asset] {
+      gap: 0.375rem;
+      padding-left: 0.75rem;
+      padding-right: 0.75rem;
+    }
+    a[data-asset] > span:first-child {
+      min-width: 0;
+      gap: 0.375rem;
+      font-size: 11.5px;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+    }
+    a[data-asset] > span:first-child > i {
+      flex-shrink: 0;
+      font-size: 11px;
+    }
+    a[data-asset] .asset-size {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-end;
+      justify-content: center;
+      white-space: nowrap;
+      flex-shrink: 0;
+      line-height: 1.08;
+      padding: 0.14rem 0.34rem;
+      gap: 0;
+    }
+    a[data-asset] .asset-size-main {
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+    }
+    a[data-asset] .asset-size-dl {
+      font-size: 7.5px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      opacity: 0.85;
+    }
   </style>
 
   <!-- Font Awesome 6 Free -->
@@ -331,8 +378,8 @@
                 ClipHaven is a modern, high-speed, 100% local video and audio downloader developed by <strong>Md Asadullah Al Munib</strong> and powered by <code class="inline-code">yt-dlp</code> and <code class="inline-code">FFmpeg</code>. Available across <strong>Windows, macOS, Linux (x64 &amp; ARM64), and Android (64-bit &amp; 32-bit)</strong>, it runs privately on your device (<code class="inline-code">127.0.0.1:8765</code>) with zero ads or telemetry.
               </p>
 
-              <!-- Live GitHub Metrics Strip -->
-              <div class="mt-4 grid grid-cols-3 gap-2 text-xs">
+              <!-- Live GitHub, npm & PyPI Metrics Strip -->
+              <div class="mt-4 grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
                 <div class="rounded-2xl border border-slate-200/80 bg-slate-50/90 px-3 py-2.5 dark:border-slate-800 dark:bg-slate-800/50">
                   <div class="flex items-center gap-1.5 font-bold text-slate-900 dark:text-white">
                     <i class="fa-solid fa-tag text-brand-500 text-xs"></i>
@@ -349,11 +396,37 @@
                 </div>
                 <div class="rounded-2xl border border-slate-200/80 bg-slate-50/90 px-3 py-2.5 dark:border-slate-800 dark:bg-slate-800/50">
                   <div class="flex items-center gap-1.5 font-bold text-slate-900 dark:text-white">
+                    <i class="fa-solid fa-cloud-arrow-down text-teal-500 text-xs"></i>
+                    <span id="stat-downloads">--</span>
+                  </div>
+                  <div class="mt-0.5 text-[11px] text-slate-500 dark:text-slate-400" data-i18n="stat4Lbl">Total Downloads</div>
+                </div>
+                <div class="rounded-2xl border border-slate-200/80 bg-slate-50/90 px-3 py-2.5 dark:border-slate-800 dark:bg-slate-800/50">
+                  <div class="flex items-center gap-1.5 font-bold text-slate-900 dark:text-white">
                     <i class="fa-solid fa-boxes-stacked text-emerald-500 text-xs"></i>
                     <span id="stat-assets">11 Builds</span>
                   </div>
                   <div class="mt-0.5 text-[11px] text-slate-500 dark:text-slate-400" data-i18n="stat3Lbl">Release Assets</div>
                 </div>
+              </div>
+
+              <!-- Live Download Breakdown Pills (GitHub Releases + npm + PyPI) -->
+              <div class="mt-2.5 flex flex-wrap items-center gap-1.5 text-[11px] font-medium">
+                <a href="https://github.com/AsadullahAlMunib/ClipHaven/releases" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 rounded-full border border-slate-200/80 bg-white/80 px-2.5 py-1 text-slate-600 hover:border-teal-500/50 hover:text-teal-600 dark:border-slate-800 dark:bg-slate-900/60 dark:text-slate-300 dark:hover:text-teal-400 transition-colors">
+                  <i class="fa-brands fa-github text-xs"></i>
+                  <span data-i18n="dlSrcGithub">GitHub:</span>
+                  <strong id="dl-count-github" class="font-bold text-slate-900 dark:text-white">--</strong>
+                </a>
+                <a href="https://www.npmjs.com/package/@asadullahalmunib/cliphaven" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 rounded-full border border-slate-200/80 bg-white/80 px-2.5 py-1 text-slate-600 hover:border-red-500/50 hover:text-red-600 dark:border-slate-800 dark:bg-slate-900/60 dark:text-slate-300 dark:hover:text-red-400 transition-colors">
+                  <i class="fa-brands fa-npm text-xs text-red-500"></i>
+                  <span data-i18n="dlSrcNpm">npm:</span>
+                  <strong id="dl-count-npm" class="font-bold text-slate-900 dark:text-white">--</strong>
+                </a>
+                <a href="https://pypi.org/project/cliphaven/" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 rounded-full border border-slate-200/80 bg-white/80 px-2.5 py-1 text-slate-600 hover:border-sky-500/50 hover:text-sky-600 dark:border-slate-800 dark:bg-slate-900/60 dark:text-slate-300 dark:hover:text-sky-400 transition-colors">
+                  <i class="fa-brands fa-python text-xs text-sky-500"></i>
+                  <span data-i18n="dlSrcPypi">PyPI:</span>
+                  <strong id="dl-count-pypi" class="font-bold text-slate-900 dark:text-white">--</strong>
+                </a>
               </div>
 
               <!-- Hero Action Buttons -->
@@ -822,6 +895,14 @@
               <i class="fa-brands fa-linux"></i>
               <span data-i18n="tabM3">macOS / Linux</span>
             </button>
+            <button type="button" data-tab="npm" class="os-tab inline-flex items-center gap-1.5 rounded-xl bg-slate-100 px-3.5 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700">
+              <i class="fa-brands fa-npm text-sm"></i>
+              <span>npm / npx</span>
+            </button>
+            <button type="button" data-tab="pypi" class="os-tab inline-flex items-center gap-1.5 rounded-xl bg-slate-100 px-3.5 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700">
+              <i class="fa-brands fa-python"></i>
+              <span>PyPI / pipx</span>
+            </button>
             <button type="button" data-tab="dev" class="os-tab inline-flex items-center gap-1.5 rounded-xl bg-slate-100 px-3.5 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700">
               <i class="fa-solid fa-terminal"></i>
               <span data-i18n="tabM4">Run from Source</span>
@@ -858,6 +939,162 @@
             <div class="flex items-center justify-between gap-2 rounded-xl bg-slate-950 px-4 py-3 font-mono text-xs text-slate-100 overflow-x-auto">
               <span>chmod +x ClipHaven-* &amp;&amp; ./ClipHaven-*</span>
               <button type="button" data-copy="chmod +x ClipHaven-* && ./ClipHaven-*" class="copy-btn shrink-0 inline-flex items-center gap-1.5 rounded-lg bg-slate-800 px-2.5 py-1 text-[11px] font-sans font-semibold text-slate-200 hover:bg-brand-600">
+                <i class="fa-regular fa-copy"></i>
+                <span>Copy</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="tab-npm" class="os-panel mt-4 hidden space-y-3.5 text-xs sm:text-sm text-slate-600 dark:text-slate-300">
+            <p data-i18n="npmDesc">Run ClipHaven directly from any terminal with Node.js 18+. Automatically uses your local Python 3.10+ environment when installed, or falls back to the cached GitHub Release binary if Python is unavailable.</p>
+
+            <div class="space-y-1.5">
+              <div class="text-xs font-semibold text-slate-700 dark:text-slate-200" data-i18n="npmCmd1Label">1. Run instantly without installing globally:</div>
+              <div class="flex items-center justify-between gap-2 rounded-xl bg-slate-950 px-4 py-2.5 font-mono text-xs text-slate-100 overflow-x-auto">
+                <span>npx @asadullahalmunib/cliphaven</span>
+                <button type="button" data-copy="npx @asadullahalmunib/cliphaven" class="copy-btn shrink-0 inline-flex items-center gap-1.5 rounded-lg bg-slate-800 px-2.5 py-1 text-[11px] font-sans font-semibold text-slate-200 hover:bg-brand-600">
+                  <i class="fa-regular fa-copy"></i><span>Copy</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="space-y-1.5">
+              <div class="text-xs font-semibold text-slate-700 dark:text-slate-200" data-i18n="npmCmd2Label">2. Install globally so you can run cliphaven from anywhere:</div>
+              <div class="flex items-center justify-between gap-2 rounded-xl bg-slate-950 px-4 py-2.5 font-mono text-xs text-slate-100 overflow-x-auto">
+                <span>npm install -g @asadullahalmunib/cliphaven</span>
+                <button type="button" data-copy="npm install -g @asadullahalmunib/cliphaven" class="copy-btn shrink-0 inline-flex items-center gap-1.5 rounded-lg bg-slate-800 px-2.5 py-1 text-[11px] font-sans font-semibold text-slate-200 hover:bg-brand-600">
+                  <i class="fa-regular fa-copy"></i><span>Copy</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="space-y-1.5">
+              <div class="text-xs font-semibold text-slate-700 dark:text-slate-200" data-i18n="npmCmd3Label">3. Open directly with a video link (auto-fills URL &amp; starts preview):</div>
+              <div class="flex items-center justify-between gap-2 rounded-xl bg-slate-950 px-4 py-2.5 font-mono text-xs text-slate-100 overflow-x-auto">
+                <span>cliphaven https://www.youtube.com/watch?v=cW4ZbT-JCPI</span>
+                <button type="button" data-copy="cliphaven https://www.youtube.com/watch?v=cW4ZbT-JCPI" class="copy-btn shrink-0 inline-flex items-center gap-1.5 rounded-lg bg-slate-800 px-2.5 py-1 text-[11px] font-sans font-semibold text-slate-200 hover:bg-brand-600">
+                  <i class="fa-regular fa-copy"></i><span>Copy</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="space-y-1.5">
+              <div class="text-xs font-semibold text-slate-700 dark:text-slate-200" data-i18n="cliDoctorLabel">4. Check system diagnostics (Node, Python, .venv, yt-dlp, FFmpeg, aria2c):</div>
+              <div class="flex items-center justify-between gap-2 rounded-xl bg-slate-950 px-4 py-2.5 font-mono text-xs text-slate-100 overflow-x-auto">
+                <span>cliphaven --doctor</span>
+                <button type="button" data-copy="cliphaven --doctor" class="copy-btn shrink-0 inline-flex items-center gap-1.5 rounded-lg bg-slate-800 px-2.5 py-1 text-[11px] font-sans font-semibold text-slate-200 hover:bg-brand-600">
+                  <i class="fa-regular fa-copy"></i><span>Copy</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="space-y-1.5">
+              <div class="text-xs font-semibold text-slate-700 dark:text-slate-200" data-i18n="cliUpdateLabel">5. Upgrade download engine (yt-dlp, imageio-ffmpeg, mutagen or cached binary):</div>
+              <div class="flex items-center justify-between gap-2 rounded-xl bg-slate-950 px-4 py-2.5 font-mono text-xs text-slate-100 overflow-x-auto">
+                <span>cliphaven --update</span>
+                <button type="button" data-copy="cliphaven --update" class="copy-btn shrink-0 inline-flex items-center gap-1.5 rounded-lg bg-slate-800 px-2.5 py-1 text-[11px] font-sans font-semibold text-slate-200 hover:bg-brand-600">
+                  <i class="fa-regular fa-copy"></i><span>Copy</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="space-y-1.5">
+              <div class="text-xs font-semibold text-slate-700 dark:text-slate-200" data-i18n="cliPortLabel">6. Start on a custom port without auto-opening the browser:</div>
+              <div class="flex items-center justify-between gap-2 rounded-xl bg-slate-950 px-4 py-2.5 font-mono text-xs text-slate-100 overflow-x-auto">
+                <span>cliphaven --port 9000 --no-browser</span>
+                <button type="button" data-copy="cliphaven --port 9000 --no-browser" class="copy-btn shrink-0 inline-flex items-center gap-1.5 rounded-lg bg-slate-800 px-2.5 py-1 text-[11px] font-sans font-semibold text-slate-200 hover:bg-brand-600">
+                  <i class="fa-regular fa-copy"></i><span>Copy</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="space-y-1.5">
+              <div class="text-xs font-semibold text-slate-700 dark:text-slate-200" data-i18n="cliNoUpdLabel">7. Skip the interactive Y/Yes/Yas or N/No CLI update check prompt:</div>
+              <div class="flex items-center justify-between gap-2 rounded-xl bg-slate-950 px-4 py-2.5 font-mono text-xs text-slate-100 overflow-x-auto">
+                <span>cliphaven --no-update-check</span>
+                <button type="button" data-copy="cliphaven --no-update-check" class="copy-btn shrink-0 inline-flex items-center gap-1.5 rounded-lg bg-slate-800 px-2.5 py-1 text-[11px] font-sans font-semibold text-slate-200 hover:bg-brand-600">
+                  <i class="fa-regular fa-copy"></i><span>Copy</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div id="tab-pypi" class="os-panel mt-4 hidden space-y-3.5 text-xs sm:text-sm text-slate-600 dark:text-slate-300">
+            <p data-i18n="pypiDesc">Run ClipHaven directly from PyPI with Python 3.10+ using pipx or pip. Includes the exact same CLI flags, direct URL launch, and interactive Y/n update prompts.</p>
+
+            <div class="space-y-1.5">
+              <div class="text-xs font-semibold text-slate-700 dark:text-slate-200" data-i18n="pypiCmd1Label">1. Run directly in an isolated environment via pipx (Recommended):</div>
+              <div class="flex items-center justify-between gap-2 rounded-xl bg-slate-950 px-4 py-2.5 font-mono text-xs text-slate-100 overflow-x-auto">
+                <span>pipx run cliphaven</span>
+                <button type="button" data-copy="pipx run cliphaven" class="copy-btn shrink-0 inline-flex items-center gap-1.5 rounded-lg bg-slate-800 px-2.5 py-1 text-[11px] font-sans font-semibold text-slate-200 hover:bg-brand-600">
+                  <i class="fa-regular fa-copy"></i><span>Copy</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="space-y-1.5">
+              <div class="text-xs font-semibold text-slate-700 dark:text-slate-200" data-i18n="pypiCmd2Label">2. Install with pip and launch from any terminal:</div>
+              <div class="flex items-center justify-between gap-2 rounded-xl bg-slate-950 px-4 py-2.5 font-mono text-xs text-slate-100 overflow-x-auto">
+                <span>pip install cliphaven &amp;&amp; cliphaven</span>
+                <button type="button" data-copy="pip install cliphaven &amp;&amp; cliphaven" class="copy-btn shrink-0 inline-flex items-center gap-1.5 rounded-lg bg-slate-800 px-2.5 py-1 text-[11px] font-sans font-semibold text-slate-200 hover:bg-brand-600">
+                  <i class="fa-regular fa-copy"></i><span>Copy</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="space-y-1.5">
+              <div class="text-xs font-semibold text-slate-700 dark:text-slate-200" data-i18n="pypiCmd3Label">3. Open directly with a video link (auto-fills URL &amp; starts preview):</div>
+              <div class="flex items-center justify-between gap-2 rounded-xl bg-slate-950 px-4 py-2.5 font-mono text-xs text-slate-100 overflow-x-auto">
+                <span>cliphaven https://www.youtube.com/watch?v=cW4ZbT-JCPI</span>
+                <button type="button" data-copy="cliphaven https://www.youtube.com/watch?v=cW4ZbT-JCPI" class="copy-btn shrink-0 inline-flex items-center gap-1.5 rounded-lg bg-slate-800 px-2.5 py-1 text-[11px] font-sans font-semibold text-slate-200 hover:bg-brand-600">
+                  <i class="fa-regular fa-copy"></i><span>Copy</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="space-y-1.5">
+              <div class="text-xs font-semibold text-slate-700 dark:text-slate-200" data-i18n="cliDoctorLabel">4. Check system diagnostics (Node, Python, .venv, yt-dlp, FFmpeg, aria2c):</div>
+              <div class="flex items-center justify-between gap-2 rounded-xl bg-slate-950 px-4 py-2.5 font-mono text-xs text-slate-100 overflow-x-auto">
+                <span>cliphaven --doctor</span>
+                <button type="button" data-copy="cliphaven --doctor" class="copy-btn shrink-0 inline-flex items-center gap-1.5 rounded-lg bg-slate-800 px-2.5 py-1 text-[11px] font-sans font-semibold text-slate-200 hover:bg-brand-600">
+                  <i class="fa-regular fa-copy"></i><span>Copy</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="space-y-1.5">
+              <div class="text-xs font-semibold text-slate-700 dark:text-slate-200" data-i18n="cliUpdateLabel">5. Upgrade download engine (yt-dlp, imageio-ffmpeg, mutagen or cached binary):</div>
+              <div class="flex items-center justify-between gap-2 rounded-xl bg-slate-950 px-4 py-2.5 font-mono text-xs text-slate-100 overflow-x-auto">
+                <span>cliphaven --update</span>
+                <button type="button" data-copy="cliphaven --update" class="copy-btn shrink-0 inline-flex items-center gap-1.5 rounded-lg bg-slate-800 px-2.5 py-1 text-[11px] font-sans font-semibold text-slate-200 hover:bg-brand-600">
+                  <i class="fa-regular fa-copy"></i><span>Copy</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="space-y-1.5">
+              <div class="text-xs font-semibold text-slate-700 dark:text-slate-200" data-i18n="cliPortLabel">6. Start on a custom port without auto-opening the browser:</div>
+              <div class="flex items-center justify-between gap-2 rounded-xl bg-slate-950 px-4 py-2.5 font-mono text-xs text-slate-100 overflow-x-auto">
+                <span>cliphaven --port 9000 --no-browser</span>
+                <button type="button" data-copy="cliphaven --port 9000 --no-browser" class="copy-btn shrink-0 inline-flex items-center gap-1.5 rounded-lg bg-slate-800 px-2.5 py-1 text-[11px] font-sans font-semibold text-slate-200 hover:bg-brand-600">
+                  <i class="fa-regular fa-copy"></i><span>Copy</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="space-y-1.5">
+              <div class="text-xs font-semibold text-slate-700 dark:text-slate-200" data-i18n="cliNoUpdLabel">7. Skip the interactive Y/Yes/Yas or N/No CLI update check prompt:</div>
+              <div class="flex items-center justify-between gap-2 rounded-xl bg-slate-950 px-4 py-2.5 font-mono text-xs text-slate-100 overflow-x-auto">
+                <span>cliphaven --no-update-check</span>
+                <button type="button" data-copy="cliphaven --no-update-check" class="copy-btn shrink-0 inline-flex items-center gap-1.5 rounded-lg bg-slate-800 px-2.5 py-1 text-[11px] font-sans font-semibold text-slate-200 hover:bg-brand-600">
+                  <i class="fa-regular fa-copy"></i><span>Copy</span>
+                </button>
+              </div>
+            </div>
+          </div>
+            <div class="flex items-center justify-between gap-2 rounded-xl bg-slate-950 px-4 py-3 font-mono text-xs text-slate-100 overflow-x-auto">
+              <span>pip install cliphaven &amp;&amp; cliphaven --doctor</span>
+              <button type="button" data-copy="pip install cliphaven &amp;&amp; cliphaven --doctor" class="copy-btn shrink-0 inline-flex items-center gap-1.5 rounded-lg bg-slate-800 px-2.5 py-1 text-[11px] font-sans font-semibold text-slate-200 hover:bg-brand-600">
                 <i class="fa-regular fa-copy"></i>
                 <span>Copy</span>
               </button>
@@ -932,7 +1169,9 @@ pytest -v</pre>
 ├── .github/
 │   ├── dependabot.yml                                             # Weekly dependency update configuration
 │   └── workflows/
-│       ├── ci.yml                                                 # Multi-OS Python tests, Ruff lint &amp; Android Gradle/lint CI
+│       ├── ci.yml                                                 # Multi-OS Python tests, Ruff lint, npm CLI &amp; Android CI
+│       ├── npm-publish.yml                                        # Auto-publish @asadullahalmunib/cliphaven on GitHub Release
+│       ├── pypi-publish.yml                                       # Auto-publish cliphaven to PyPI on GitHub Release
 │       └── release.yml                                            # Automated 11-asset release builder (Desktop, Android &amp; Source)
 ├── android/                                                       # Self-contained Android APK project (Kotlin + youtubedl-android)
 │   ├── build.gradle.kts                                           # Root Android Gradle plugin configuration
@@ -957,6 +1196,8 @@ pytest -v</pre>
 │               │   └── notification_download_progress.xml         # 3-line DecoratedCustomViewStyle progress layout
 │               └── xml/
 │                   └── file_paths.xml                             # FileProvider storage paths for direct notification Play
+├── bin/
+│   └── cliphaven.js                                               # Hybrid npm/npx CLI launcher (Python .venv -> Release binary)
 ├── core/                                                          # Modular Python backend helpers
 │   ├── __init__.py                                                # Core Python package initializer
 │   ├── playlist.py                                                # Direct playlist Page-1 &amp; InnerTube continuation pagination
@@ -970,11 +1211,13 @@ pytest -v</pre>
 ├── .gitignore                                                     # Git ignore rules for caches, venvs &amp; build artifacts
 ├── CHANGELOG.md                                                   # Detailed record of updates and version history
 ├── LICENSE                                                        # MIT Open Source License
+├── MANIFEST.in                                                    # PyPI source distribution asset include rules
 ├── README.md                                                      # English documentation
 ├── README_BN.md                                                   # Bangla documentation
 ├── app.js                                                         # Client state, Up Next queue, clip slider, sound/haptics &amp; polling
 ├── index.html                                                     # Bilingual EN/বাংলা Studio UI markup
 ├── logo.svg                                                       # Vector application logo and favicon
+├── package.json                                                   # npm package (@asadullahalmunib/cliphaven), bin &amp; dev scripts
 ├── pyproject.toml                                                 # Project metadata &amp; Ruff/pytest configuration
 ├── requirements.txt                                               # Core Python dependencies (yt-dlp, imageio-ffmpeg, mutagen)
 ├── server.py                                                      # Local HTTP server, fast previews &amp; yt-dlp / FFmpeg backend
@@ -1217,6 +1460,10 @@ pytest -v</pre>
         stat1Lbl: "Active Release",
         stat2Lbl: "Repo Stars",
         stat3Lbl: "Release Assets",
+        stat4Lbl: "Total Downloads",
+        dlSrcGithub: "GitHub:",
+        dlSrcNpm: "npm:",
+        dlSrcPypi: "PyPI:",
         heroBtnDownload: "Quick Downloads",
         heroBtnGithub: "GitHub Repo",
         heroBtnStart: "Setup Guide",
@@ -1272,6 +1519,20 @@ pytest -v</pre>
         tabM2: "Android (APK)",
         tabM3: "macOS / Linux",
         tabM4: "Run from Source",
+        npmDesc: "Run ClipHaven directly from any terminal with Node.js 18+. Automatically uses your local Python 3.10+ environment when installed, or falls back to the cached GitHub Release binary if Python is unavailable.",
+        npmCmd1Label: "1. Run instantly without installing globally:",
+        npmCmd2Label: "2. Install globally so you can run cliphaven from anywhere:",
+        npmCmd3Label: "3. Open directly with a video link (auto-fills URL & starts preview):",
+        cliDoctorLabel: "4. Check system diagnostics (Node, Python, .venv, yt-dlp, FFmpeg, aria2c):",
+        cliUpdateLabel: "5. Upgrade download engine (yt-dlp, imageio-ffmpeg, mutagen or cached binary):",
+        cliPortLabel: "6. Start on a custom port without auto-opening the browser:",
+        cliNoUpdLabel: "7. Skip the interactive Y/Yes/Yas or N/No CLI update check prompt:",
+        cliNoUpdHint: "# Skip 4-hour CLI update check prompt",
+        pypiDesc: "Run ClipHaven directly from PyPI with Python 3.10+ using pipx or pip. Includes the exact same CLI flags, direct URL launch, and interactive Y/n update prompts.",
+        pypiCmd1Label: "1. Run directly in an isolated environment via pipx (Recommended):",
+        pypiCmd2Label: "2. Install with pip and launch from any terminal:",
+        pypiCmd3Label: "3. Open directly with a video link (auto-fills URL & starts preview):",
+        pypiCmd4Label: "4. Useful CLI commands (run individually):",
         m1Step1: "Download ClipHaven-Windows-All.zip (Recommended) or ClipHaven-Windows.exe from the Quick Downloads cards above.",
         m1Step2: "Extract the archive and run ClipHaven.exe, or double-click setup-and-run.bat in the source folder. Your browser opens http://127.0.0.1:8765/ automatically.",
         m2Step1: "Download and install ClipHaven-Android-64bit.apk (arm64-v8a for modern phones) or ClipHaven-Android-32bit.apk (armeabi-v7a for older 32-bit devices).",
@@ -1348,6 +1609,10 @@ pytest -v</pre>
         stat1Lbl: "সক্রিয় রিলিজ",
         stat2Lbl: "গিটহাব স্টার",
         stat3Lbl: "রিলিজ প্যাকেজ",
+        stat4Lbl: "মোট ডাউনলোড",
+        dlSrcGithub: "GitHub:",
+        dlSrcNpm: "npm:",
+        dlSrcPypi: "PyPI:",
         heroBtnDownload: "দ্রুত ডাউনলোড",
         heroBtnGithub: "GitHub রিপোজিটরি",
         heroBtnStart: "সেটআপ গাইড",
@@ -1403,6 +1668,20 @@ pytest -v</pre>
         tabM2: "Android (APK)",
         tabM3: "macOS / Linux",
         tabM4: "সোর্স থেকে রান",
+        npmDesc: "Node.js 18+ দিয়ে যেকোনো টার্মিনাল থেকে সরাসরি ClipHaven চালান। পিসিতে Python 3.10+ থাকলে স্বয়ংক্রিয়ভাবে ~/.cliphaven/venv ব্যবহার করে, আর Python না থাকলে অটোমেটিক GitHub Release থেকে প্রিবিল্ট বাইনারি ক্যাশ করে চালায়।",
+        npmCmd1Label: "১. গ্লোবাল ইনস্টল ছাড়াই সরাসরি চালান:",
+        npmCmd2Label: "২. গ্লোবালি ইনস্টল করুন যাতে যেকোনো জায়গা থেকে cliphaven কমান্ড চালানো যায়:",
+        npmCmd3Label: "৩. সরাসরি ভিডিও লিংকসহ চালু করুন (URL অটো-ফিল ও প্রিভিউ শুরু হবে):",
+        cliDoctorLabel: "৪. সিস্টেম ও ডিপেন্ডেন্সি চেক করুন (Node, Python, .venv, yt-dlp, FFmpeg, aria2c):",
+        cliUpdateLabel: "৫. ডাউনলোড ইঞ্জিন আপডেট করুন (yt-dlp, imageio-ffmpeg, mutagen বা ক্যাশড বাইনারি):",
+        cliPortLabel: "৬. কাস্টম পোর্টে ও ব্রাউজার না খুলেই সার্ভার চালু করুন:",
+        cliNoUpdLabel: "৭. ইন্টারঅ্যাক্টিভ Y/Yes/Yas বা N/No CLI আপডেট চেক স্কিপ করুন:",
+        cliNoUpdHint: "# ৪-ঘণ্টার CLI আপডেট চেক প্রম্পট স্কিপ করুন",
+        pypiDesc: "Python 3.10+ এ pipx বা pip ব্যবহার করে PyPI থেকে সরাসরি ClipHaven চালান। এতে npm CLI-এর মতোই সব ফ্ল্যাগ, সরাসরি লিংক লঞ্চ এবং ইন্টারঅ্যাক্টিভ Y/n আপডেট প্রম্পট রয়েছে।",
+        pypiCmd1Label: "১. pipx দিয়ে আলাদা আইসোলেটেড এনভায়রনমেন্টে সরাসরি চালান (প্রস্তাবিত):",
+        pypiCmd2Label: "২. pip দিয়ে ইনস্টল করে যেকোনো টার্মিনাল থেকে চালু করুন:",
+        pypiCmd3Label: "৩. সরাসরি ভিডিও লিংকসহ চালু করুন (URL অটো-ফিল ও প্রিভিউ শুরু হবে):",
+        pypiCmd4Label: "৪. প্রয়োজনীয় CLI কমান্ডসমূহ (আলাদাভাবে চালান):",
         m1Step1: "উপরের ডাউনলোড কার্ড থেকে ClipHaven-Windows-All.zip (প্রস্তাবিত) অথবা ClipHaven-Windows.exe ডাউনলোড করুন।",
         m1Step2: "জিপ ফাইলটি আনজিপ করে ClipHaven.exe চালু করুন, অথবা সোর্স ফোল্ডারে setup-and-run.bat ফাইলে ডাবল-ক্লিক করুন। স্বয়ংক্রিয়ভাবে ব্রাউজারে http://127.0.0.1:8765/ খুলে যাবে।",
         m2Step1: "আধুনিক ৬৪-বিট ফোনের জন্য ClipHaven-Android-64bit.apk (arm64-v8a) অথবা পুরনো ৩২-বিট ফোনের জন্য ClipHaven-Android-32bit.apk (armeabi-v7a) ডাউনলোড ও ইনস্টল করুন।",
@@ -1524,6 +1803,7 @@ pytest -v</pre>
         if (dict[key]) el.textContent = dict[key];
       });
 
+
       document.querySelectorAll('[data-i18n-html]').forEach(el => {
         const key = el.getAttribute('data-i18n-html');
         if (dict[key]) el.innerHTML = dict[key];
@@ -1606,7 +1886,93 @@ pytest -v</pre>
       }
     }
 
-    function applyGitHubData(repo, rel) {
+    function formatCompactCount(n) {
+      if (typeof n !== 'number' || !Number.isFinite(n) || n < 0) return '--';
+      if (n >= 1000000) return (n / 1000000).toFixed(1).replace(/\.0$/, '') + 'M';
+      if (n >= 1000) return (n / 1000).toFixed(1).replace(/\.0$/, '') + 'K';
+      return n.toLocaleString('en-US');
+    }
+
+    function parseCompactCount(raw) {
+      if (typeof raw === 'number' && Number.isFinite(raw)) return raw;
+      const s = String(raw || '').trim().toLowerCase().replace(/\/month|\/week|\/day|\/year|,/g, '').trim();
+      const m = s.match(/^([\d.]+)\s*([kmb])?$/);
+      if (!m) return null;
+      const val = parseFloat(m[1]);
+      if (!Number.isFinite(val)) return null;
+      const mult = m[2] === 'm' ? 1000000 : m[2] === 'k' ? 1000 : m[2] === 'b' ? 1000000000 : 1;
+      return Math.round(val * mult);
+    }
+
+    async function fetchNpmDownloads() {
+      try {
+        const r = await fetch('https://api.npmjs.org/downloads/point/2020-01-01:2035-12-31/%40asadullahalmunib%2Fcliphaven');
+        if (r.ok) {
+          const d = await r.json();
+          if (typeof d.downloads === 'number') return d.downloads;
+        }
+      } catch (_) {}
+      try {
+        const s = await fetch('https://img.shields.io/npm/dt/%40asadullahalmunib%2Fcliphaven.json');
+        if (s.ok) {
+          const j = await s.json();
+          const parsed = parseCompactCount(j.message);
+          if (parsed !== null) return parsed;
+        }
+      } catch (_) {}
+      return null;
+    }
+
+    async function fetchPypiDownloads() {
+      try {
+        const p = await fetch('https://img.shields.io/pepy/dt/cliphaven.json');
+        if (p.ok) {
+          const j = await p.json();
+          const parsed = parseCompactCount(j.message);
+          if (parsed !== null) return parsed;
+        }
+      } catch (_) {}
+      try {
+        const r = await fetch('https://pypistats.org/api/packages/cliphaven/recent');
+        if (r.ok) {
+          const d = await r.json();
+          if (d && d.data && typeof d.data.last_month === 'number') return d.data.last_month;
+        }
+      } catch (_) {}
+      try {
+        const s = await fetch('https://img.shields.io/pypi/dm/cliphaven.json');
+        if (s.ok) {
+          const j = await s.json();
+          const parsed = parseCompactCount(j.message);
+          if (parsed !== null) return parsed;
+        }
+      } catch (_) {}
+      return null;
+    }
+
+    function applyDownloadStats(stats) {
+      if (!stats) return;
+      const ghEl = document.getElementById('dl-count-github');
+      const npmEl = document.getElementById('dl-count-npm');
+      const pypiEl = document.getElementById('dl-count-pypi');
+      const totalEl = document.getElementById('stat-downloads');
+
+      const gh = typeof stats.github === 'number' ? stats.github : null;
+      const npm = typeof stats.npm === 'number' ? stats.npm : null;
+      const pypi = typeof stats.pypi === 'number' ? stats.pypi : null;
+
+      if (ghEl) ghEl.textContent = gh !== null ? formatCompactCount(gh) : '--';
+      if (npmEl) npmEl.textContent = npm !== null ? formatCompactCount(npm) : '0';
+      if (pypiEl) pypiEl.textContent = pypi !== null ? formatCompactCount(pypi) : '0';
+
+      if (totalEl && (gh !== null || npm !== null || pypi !== null)) {
+        const total = (gh || 0) + (npm || 0) + (pypi || 0);
+        totalEl.textContent = formatCompactCount(total);
+        totalEl.title = 'GitHub: ' + (gh ?? 0) + ' • npm: ' + (npm ?? 0) + ' • PyPI: ' + (pypi ?? 0);
+      }
+    }
+
+    function applyGitHubData(repo, rel, stats) {
       if (repo) {
         if (typeof repo.stargazers_count === 'number') {
           document.getElementById('stat-stars').textContent = repo.stargazers_count + ' Stars';
@@ -1639,17 +2005,29 @@ pytest -v</pre>
               const sizeEl = link.querySelector('.asset-size');
               if (sizeEl && found.size) {
                 const mb = (found.size / (1024 * 1024)).toFixed(1);
-                sizeEl.textContent = mb + ' MB';
+                sizeEl.textContent = '';
+                const mainSpan = document.createElement('span');
+                mainSpan.className = 'asset-size-main';
+                mainSpan.textContent = mb + 'MB';
+                sizeEl.appendChild(mainSpan);
+                if (typeof found.download_count === 'number' && found.download_count > 0) {
+                  const dlSpan = document.createElement('span');
+                  dlSpan.className = 'asset-size-dl';
+                  dlSpan.textContent = formatCompactCount(found.download_count) + '↓';
+                  sizeEl.appendChild(dlSpan);
+                }
               }
             }
           });
         }
         renderReleaseNotesDom(rel);
       }
+
+      if (stats) applyDownloadStats(stats);
     }
 
-    // Dynamic GitHub API Sync with 15-minute localStorage Cache
-    const GH_CACHE_KEY = 'cliphaven_gh_cache_v1';
+    // Dynamic GitHub + npm + PyPI API Sync with 15-minute localStorage Cache
+    const GH_CACHE_KEY = 'cliphaven_gh_cache_v3';
     const GH_CACHE_TTL = 15 * 60 * 1000;
 
     async function syncFromGitHub(forceRefresh = false) {
@@ -1659,7 +2037,7 @@ pytest -v</pre>
         try {
           const cached = JSON.parse(localStorage.getItem(GH_CACHE_KEY) || 'null');
           if (cached && (Date.now() - cached.ts < GH_CACHE_TTL)) {
-            applyGitHubData(cached.repo, cached.rel);
+            applyGitHubData(cached.repo, cached.rel, cached.stats);
             return;
           }
         } catch (_) {}
@@ -1667,30 +2045,51 @@ pytest -v</pre>
 
       if (refreshIcon) refreshIcon.classList.add('fa-spin');
       try {
-        const [repoOut, relOut] = await Promise.allSettled([
+        const [repoOut, allRelOut, npmOut, pypiOut] = await Promise.allSettled([
           fetch('https://api.github.com/repos/AsadullahAlMunib/ClipHaven', { headers: { Accept: 'application/vnd.github+json' } }),
-          fetch('https://api.github.com/repos/AsadullahAlMunib/ClipHaven/releases/latest', { headers: { Accept: 'application/vnd.github+json' } })
+          fetch('https://api.github.com/repos/AsadullahAlMunib/ClipHaven/releases?per_page=100', { headers: { Accept: 'application/vnd.github+json' } }),
+          fetchNpmDownloads(),
+          fetchPypiDownloads()
         ]);
 
         const repo = (repoOut.status === 'fulfilled' && repoOut.value.ok) ? await repoOut.value.json() : null;
-        let rel = (relOut.status === 'fulfilled' && relOut.value.ok) ? await relOut.value.json() : null;
+        const allReleases = (allRelOut.status === 'fulfilled' && allRelOut.value.ok) ? await allRelOut.value.json() : null;
+
         const pubTagRe = /^[vV]\d+\.\d+\.\d+(?:[-+].*)?$/;
-        if (!rel || !pubTagRe.test(String(rel.tag_name || '').trim())) {
+        let rel = null;
+        let ghDownloads = null;
+
+        if (Array.isArray(allReleases) && allReleases.length > 0) {
+          rel = allReleases.find(r => !r.draft && !r.prerelease && pubTagRe.test(String(r.tag_name || '').trim()))
+            || allReleases.find(r => !r.draft)
+            || allReleases[0];
+          ghDownloads = allReleases.reduce((sum, r) => {
+            if (!Array.isArray(r.assets)) return sum;
+            return sum + r.assets.reduce((aSum, a) => aSum + (Number(a.download_count) || 0), 0);
+          }, 0);
+        } else {
           try {
-            const listRes = await fetch('https://api.github.com/repos/AsadullahAlMunib/ClipHaven/releases?per_page=6', { headers: { Accept: 'application/vnd.github+json' } });
-            if (listRes.ok) {
-              const arr = await listRes.json();
-              if (Array.isArray(arr)) {
-                rel = arr.find(r => !r.draft && !r.prerelease && pubTagRe.test(String(r.tag_name || '').trim())) || rel;
+            const latestRes = await fetch('https://api.github.com/repos/AsadullahAlMunib/ClipHaven/releases/latest', { headers: { Accept: 'application/vnd.github+json' } });
+            if (latestRes.ok) {
+              rel = await latestRes.json();
+              if (Array.isArray(rel.assets)) {
+                ghDownloads = rel.assets.reduce((aSum, a) => aSum + (Number(a.download_count) || 0), 0);
               }
             }
           } catch (_) {}
         }
-        applyGitHubData(repo, rel);
 
-        if (repo || rel) {
+        const stats = {
+          github: ghDownloads,
+          npm: npmOut.status === 'fulfilled' ? npmOut.value : null,
+          pypi: pypiOut.status === 'fulfilled' ? pypiOut.value : null
+        };
+
+        applyGitHubData(repo, rel, stats);
+
+        if (repo || rel || stats.github !== null || stats.npm !== null || stats.pypi !== null) {
           try {
-            localStorage.setItem(GH_CACHE_KEY, JSON.stringify({ ts: Date.now(), repo, rel }));
+            localStorage.setItem(GH_CACHE_KEY, JSON.stringify({ ts: Date.now(), repo, rel, stats }));
           } catch (_) {}
           return true;
         }
