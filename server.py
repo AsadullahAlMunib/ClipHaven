@@ -61,24 +61,24 @@ VALID_FORMATS = {"mp4", "mkv", "webm", "mp3", "m4a", "wav"}
 VALID_QUALITIES = {"best", "2160", "1440", "1080", "720", "480", "360"}
 from core.subtitles import (
     SUB_OR_THUMB_EXTS,
-    SUB_TEXT_EXTS,
-    SUB_SHIFT_MARKER,
-    _SUB_TS_LINE_RE,
-    _SUB_INLINE_TS_RE,
-    parse_sub_timestamp_ms,
-    format_sub_timestamp_ms,
-    trim_and_shift_subtitle_text,
-    trim_and_shift_subtitle_file,
+    SUB_TEXT_EXTS,  # noqa: F401
+    SUB_SHIFT_MARKER,  # noqa: F401
+    _SUB_TS_LINE_RE,  # noqa: F401
+    _SUB_INLINE_TS_RE,  # noqa: F401
+    parse_sub_timestamp_ms,  # noqa: F401
+    format_sub_timestamp_ms,  # noqa: F401
+    trim_and_shift_subtitle_text,  # noqa: F401
+    trim_and_shift_subtitle_file,  # noqa: F401
     _has_active_video_file_in_dir,
     sync_clip_subtitles_in_dir,
 )
 from core.playlist import (
     _format_playlist_entry,
-    _find_inner_continuation_token,
-    _parse_youtube_video_item,
-    _collect_playlist_videos_and_tokens,
-    _extract_yt_items_and_token,
-    _post_youtube_innertube_browse,
+    _find_inner_continuation_token,  # noqa: F401
+    _parse_youtube_video_item,  # noqa: F401
+    _collect_playlist_videos_and_tokens,  # noqa: F401
+    _extract_yt_items_and_token,  # noqa: F401
+    _post_youtube_innertube_browse,  # noqa: F401
     _fetch_youtube_playlist_direct_continuations as _yt_fetch_direct_continuations,
     fetch_youtube_playlist_page1_fast as _yt_fetch_playlist_page1_fast,
 )
