@@ -2,7 +2,7 @@ name: Publish to PyPI (cliphaven)
 
 on:
   release:
-    types: [published]
+    types: [released]
 
 permissions:
   contents: read
@@ -20,12 +20,15 @@ jobs:
         id: gate
         env:
           REL_TAG: ${{ github.event.release.tag_name }}
+          HAS_PYPI_TOKEN: ${{ secrets.PYPI_API_TOKEN != '' }}
         run: |
           if [[ "$REL_TAG" =~ ^[vV]([0-9]+\.[0-9]+\.[0-9]+)$ ]]; then
             echo "should_publish=true" >> "$GITHUB_OUTPUT"
             echo "pkg_version=${BASH_REMATCH[1]}" >> "$GITHUB_OUTPUT"
+            echo "has_pypi_token=$HAS_PYPI_TOKEN" >> "$GITHUB_OUTPUT"
           else
             echo "should_publish=false" >> "$GITHUB_OUTPUT"
+            echo "has_pypi_token=false" >> "$GITHUB_OUTPUT"
             echo "Skipping PyPI publish for non-stable tag '$REL_TAG'."
           fi
 
@@ -71,11 +74,14 @@ jobs:
           twine check dist/*
 
       - name: Publish to PyPI (Trusted Publisher OIDC)
-        if: steps.gate.outputs.should_publish == 'true' && secrets.PYPI_API_TOKEN == ''
+        if: steps.gate.outputs.should_publish == 'true' && steps.gate.outputs.has_pypi_token != 'true'
         uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          skip-existing: true
 
       - name: Publish to PyPI (API Token Fallback)
-        if: steps.gate.outputs.should_publish == 'true' && secrets.PYPI_API_TOKEN != ''
+        if: steps.gate.outputs.should_publish == 'true' && steps.gate.outputs.has_pypi_token == 'true'
         uses: pypa/gh-action-pypi-publish@release/v1
         with:
           password: ${{ secrets.PYPI_API_TOKEN }}
+          skip-existing: true

@@ -3,8 +3,6 @@ from __future__ import annotations
 from pathlib import Path
 import os
 import re
-import threading
-import time
 
 SUB_OR_THUMB_EXTS = {
     ".vtt", ".srt", ".ass", ".ssa", ".ttml",
