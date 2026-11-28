@@ -2,7 +2,7 @@ name: Publish to npm & GitHub Packages (@asadullahalmunib/cliphaven)
 
 on:
   release:
-    types: [published]
+    types: [released]
 
 permissions:
   contents: read
@@ -74,7 +74,13 @@ jobs:
         if: steps.gate.outputs.is_stable == 'true' && steps.gate.outputs.has_npm_token == 'true'
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
-        run: npm publish --provenance --access public
+          TAG_VER: ${{ steps.gate.outputs.pkg_version }}
+        run: |
+          if npm view "@asadullahalmunib/cliphaven@${TAG_VER}" version >/dev/null 2>&1; then
+            echo "Version ${TAG_VER} already published on npmjs.com — skipping."
+          else
+            npm publish --provenance --access public
+          fi
 
       - name: Set up Node.js 20 (GitHub Packages)
         if: steps.gate.outputs.is_stable == 'true'
@@ -88,4 +94,10 @@ jobs:
         if: steps.gate.outputs.is_stable == 'true'
         env:
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: npm publish --registry=https://npm.pkg.github.com
+          TAG_VER: ${{ steps.gate.outputs.pkg_version }}
+        run: |
+          if npm view "@asadullahalmunib/cliphaven@${TAG_VER}" version --registry=https://npm.pkg.github.com >/dev/null 2>&1; then
+            echo "Version ${TAG_VER} already published on GitHub Packages — skipping."
+          else
+            npm publish --registry=https://npm.pkg.github.com
+          fi
