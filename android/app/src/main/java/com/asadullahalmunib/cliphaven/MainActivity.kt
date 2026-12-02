@@ -56,7 +56,7 @@ class MainActivity : AppCompatActivity() {
         private const val REQ_STORAGE_PERMISSION = 1001
         private const val REQ_OPEN_DOCUMENT_TREE = 1002
         private const val MAX_JOBS = 40
-        private const val APP_VERSION = "3.4.0"
+        private const val APP_VERSION = "3.4.1"
         private const val PREFS_NAME = "cliphaven_engine_prefs"
         private const val KEY_YTDLP_UPDATED_AT = "ytdlp_nightly_updated_at_v330"
         private const val KEY_REL_CHECKED_AT = "github_rel_checked_at"
