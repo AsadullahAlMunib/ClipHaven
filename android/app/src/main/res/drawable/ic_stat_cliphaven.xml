@@ -4,14 +4,17 @@
     android:height="24dp"
     android:viewportWidth="128"
     android:viewportHeight="128">
-    <!-- ClipHaven logo.svg monochrome silhouette (Play triangle + Download arrow + Tray) -->
+    <!-- ClipHaven v3.4.1 monochrome status bar icon (Shield + Download Arrow + Folder) -->
     <path
-        android:fillColor="#66FFFFFF"
-        android:pathData="M44,37.5c0,-3.2 3.5,-5.2 6.3,-3.5l26.4,15.8c2.7,1.6 2.7,5.4 0,7L50.3,72.6c-2.8,1.7 -6.3,-0.3 -6.3,-3.5V37.5z" />
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="7"
+        android:strokeLineJoin="round"
+        android:pathData="M64,12 C79,20 94,25 108,27 V61 C108,89 89,106 64,115 C39,106 20,89 20,61 V27 C34,25 49,20 64,12 Z" />
     <path
         android:fillColor="#FFFFFFFF"
-        android:pathData="M64,24a7,7 0,0 1,7 7v37.5l11.8,-11.8a7,7 0,1 1,9.9 9.9l-22,22a7,7 0,0 1,-9.9 0l-22,-22a7,7 0,1 1,9.9 -9.9L57,68.5V31a7,7 0,0 1,7 -7z" />
+        android:pathData="M55,28 H73 V56 H89 L64,84 L39,56 H55 Z" />
     <path
         android:fillColor="#FFFFFFFF"
-        android:pathData="M34,99a6,6 0,0 1,6 -6h48a6,6 0,1 1,0 12H40a6,6 0,0 1,-6 -6z" />
+        android:pathData="M42,84 H86 A4,4 0 0 1 90,88 V92 A4,4 0 0 1 86,96 H42 A4,4 0 0 1 38,92 V88 A4,4 0 0 1 42,84 Z" />
 </vector>
