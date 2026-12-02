@@ -3,6 +3,14 @@
 All notable changes to **ClipHaven** are documented in this file.
 
 
+## [[3.4.1](https://github.com/AsadullahAlMunib/ClipHaven/releases/tag/v3.4.1)] - 2026-12-02
+
+### Changed & Improved
+- **Refined ClipHaven Brand Logo (`logo.svg`, `android/.../res/mipmap-*`, `ic_stat_cliphaven.xml`)**: Replaced the application logo with a sculpted Deep Slate + Teal shield icon featuring a bold download arrow, play triangle, clip-cutting scissors, local folder, clean privacy padlock, and Haven house—along with a matching monochrome Android status-bar vector (`ic_stat_cliphaven.xml`).
+- **High-Resolution Android Launcher Icons (`scripts/generate_icons.py`, `mipmap-*`)**: Upgraded Android mipmap launcher icons (`ic_launcher.png` & full-bleed circular `ic_launcher_round.png`) to crisp 2× high-DPI resolutions (`96px` to `512px`) so icons remain sharp on modern high-density screens and galleries.
+- **Synced Raw Logo URLs (`docs/index.html`, `index.html`, `npm-publish.yml`, `pypi-publish.yml`)**: Switched legacy commit-pinned `logo.svg` URLs to `refs/heads/main/logo.svg` so GitHub Pages Docs, npm, and PyPI automatically display the updated logo.
+
+
 ## [[3.4.0](https://github.com/AsadullahAlMunib/ClipHaven/releases/tag/v3.4.0)] - 2026-11-28
 
 ### Added

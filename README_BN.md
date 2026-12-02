@@ -5,17 +5,16 @@
 **আপনার ক্লিপ কেটে নিন, সংরক্ষণ করুন আর উপভোগ করুন — লোকালি, নিরাপদে ও অনায়াসে।**
 
 ![CI Status](https://img.shields.io/badge/CI-passing-brightgreen)
-[![Release](https://img.shields.io/badge/version-v3.4.0-blue)](https://github.com/AsadullahAlMunib/ClipHaven/releases/tag/v3.4.0)
+[![Release](https://img.shields.io/badge/version-v3.4.1-blue)](https://github.com/AsadullahAlMunib/ClipHaven/releases/tag/v3.4.1)
 [![npm](https://img.shields.io/npm/v/%40asadullahalmunib%2Fcliphaven?logo=npm&logoColor=white&color=cb3837)](https://www.npmjs.com/package/@asadullahalmunib/cliphaven)
 [![PyPI](https://img.shields.io/pypi/v/cliphaven?logo=pypi&logoColor=white&color=3776AB)](https://pypi.org/project/cliphaven/)
 ![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android-lightgrey)
 [![Developer](https://img.shields.io/badge/developer-Md%20Asadullah%20Al%20Munib-8b5cf6)](https://github.com/AsadullahAlMunib)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-
-[![GitHub Downloads](https://img.shields.io/github/downloads/AsadullahAlMunib/ClipHaven/total?logo=github&logoColor=white&label=GitHub%20%E2%86%93&color=14b8a6)](https://github.com/AsadullahAlMunib/ClipHaven/releases)
-[![npm Downloads](https://img.shields.io/npm/dt/%40asadullahalmunib%2Fcliphaven?logo=npm&logoColor=white&label=npm%20%E2%86%93&color=cb3837)](https://www.npmjs.com/package/@asadullahalmunib/cliphaven)
-[![PyPI Downloads](https://img.shields.io/pepy/dt/cliphaven?logo=pypi&logoColor=white&label=PyPI%20%E2%86%93&color=3776AB)](https://pypi.org/project/cliphaven/)
+[![GitHub Downloads](https://img.shields.io/github/downloads/AsadullahAlMunib/ClipHaven/total?logo=github&logoColor=white&label=GitHub%20Downloads&color=14b8a6)](https://github.com/AsadullahAlMunib/ClipHaven/releases)
+[![npm Downloads](https://img.shields.io/npm/dt/%40asadullahalmunib%2Fcliphaven?logo=npm&logoColor=white&label=npm%20Downloads&color=cb3837)](https://www.npmjs.com/package/@asadullahalmunib/cliphaven)
+[![PyPI Downloads](https://img.shields.io/pepy/dt/cliphaven?logo=pypi&logoColor=white&label=PyPI%20Downloads&color=3776AB)](https://pypi.org/project/cliphaven/)
 
 [![Read in English](https://img.shields.io/badge/Read%20in-English-2563eb?style=for-the-badge&logo=googletranslate&logoColor=white&labelColor=1e293b)](README.md)
 
@@ -65,41 +64,41 @@ ClipHaven একটি আধুনিক, দ্রুতগতির ও ১�
 <a id="quick-downloads"></a>
 ## ⚡ দ্রুত ডাউনলোড
 
-> 💡 **লেটেস্ট রিলিজ: [`v3.4.0`](https://github.com/AsadullahAlMunib/ClipHaven/releases/tag/v3.4.0)** — ইন্টারঅ্যাক্টিভ ডাউনলোড কার্ড, লাইভ রিলিজ নোট এবং ভিডিও গাইড দেখতে ভিজিট করুন [**অফিশিয়াল ডকুমেন্টেশন**](https://asadullahalmunib.github.io/ClipHaven/#downloads)।
+> 💡 **লেটেস্ট রিলিজ: [`v3.4.1`](https://github.com/AsadullahAlMunib/ClipHaven/releases/tag/v3.4.1)** — ইন্টারঅ্যাক্টিভ ডাউনলোড কার্ড, লাইভ রিলিজ নোট এবং ভিডিও গাইড দেখতে ভিজিট করুন [**অফিশিয়াল ডকুমেন্টেশন**](https://asadullahalmunib.github.io/ClipHaven/#downloads)।
 
 <details open>
-  <summary><strong>📥 আপনার ডিভাইসের জন্য ClipHaven <code>v3.4.0</code> বেছে নিতে ও ডাউনলোড করতে এখানে ক্লিক করুন (ড্রপডাউন মেনু)</strong></summary>
+  <summary><strong>📥 আপনার ডিভাইসের জন্য ClipHaven <code>v3.4.1</code> বেছে নিতে ও ডাউনলোড করতে এখানে ক্লিক করুন (ড্রপডাউন মেনু)</strong></summary>
   <br />
 
 - **🪟 Windows:**
-  - ⭐ [**`ClipHaven-Windows-All.zip`**](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.0/ClipHaven-Windows-All.zip) — *`FFmpeg` ও সব ডিপেন্ডেন্সিসহ সম্পূর্ণ Windows বান্ডেল (প্রস্তাবিত)*
-  - 📦 [**`ClipHaven-Windows.exe`**](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.0/ClipHaven-Windows.exe) — *স্ট্যান্ডঅ্যালোন সিঙ্গেল-ফাইল পোর্টেবল Windows অ্যাপ*
+  - ⭐ [**`ClipHaven-Windows-All.zip`**](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.1/ClipHaven-Windows-All.zip) — *`FFmpeg` ও সব ডিপেন্ডেন্সিসহ সম্পূর্ণ Windows বান্ডেল (প্রস্তাবিত)*
+  - 📦 [**`ClipHaven-Windows.exe`**](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.1/ClipHaven-Windows.exe) — *স্ট্যান্ডঅ্যালোন সিঙ্গেল-ফাইল পোর্টেবল Windows অ্যাপ*
 - **🐧 Linux (x64 ও ARM64):**
-  - ⭐ [**`ClipHaven-Linux-x64-All.zip`**](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.0/ClipHaven-Linux-x64-All.zip) — *`FFmpeg` ও সব ডিপেন্ডেন্সিসহ সম্পূর্ণ Linux x64 বান্ডেল*
-  - 📦 [**`ClipHaven-Linux-x64`**](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.0/ClipHaven-Linux-x64) — *স্ট্যান্ডঅ্যালোন সিঙ্গেল-ফাইল Linux x64 বাইনারি*
-  - ⭐ [**`ClipHaven-Linux-ARM64-All.zip`**](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.0/ClipHaven-Linux-ARM64-All.zip) — *`FFmpeg` ও সব ডিপেন্ডেন্সিসহ সম্পূর্ণ Linux ARM64 বান্ডেল*
-  - 📦 [**`ClipHaven-Linux-ARM64`**](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.0/ClipHaven-Linux-ARM64) — *স্ট্যান্ডঅ্যালোন সিঙ্গেল-ফাইল Linux ARM64 বাইনারি*
+  - ⭐ [**`ClipHaven-Linux-x64-All.zip`**](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.1/ClipHaven-Linux-x64-All.zip) — *`FFmpeg` ও সব ডিপেন্ডেন্সিসহ সম্পূর্ণ Linux x64 বান্ডেল*
+  - 📦 [**`ClipHaven-Linux-x64`**](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.1/ClipHaven-Linux-x64) — *স্ট্যান্ডঅ্যালোন সিঙ্গেল-ফাইল Linux x64 বাইনারি*
+  - ⭐ [**`ClipHaven-Linux-ARM64-All.zip`**](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.1/ClipHaven-Linux-ARM64-All.zip) — *`FFmpeg` ও সব ডিপেন্ডেন্সিসহ সম্পূর্ণ Linux ARM64 বান্ডেল*
+  - 📦 [**`ClipHaven-Linux-ARM64`**](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.1/ClipHaven-Linux-ARM64) — *স্ট্যান্ডঅ্যালোন সিঙ্গেল-ফাইল Linux ARM64 বাইনারি*
 - **🍎 macOS:**
-  - ⭐ [**`ClipHaven-macOS-All.zip`**](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.0/ClipHaven-macOS-All.zip) — *`FFmpeg` ও সব ডিপেন্ডেন্সিসহ সম্পূর্ণ macOS বান্ডেল*
-  - 📦 [**`ClipHaven-macOS`**](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.0/ClipHaven-macOS) — *স্ট্যান্ডঅ্যালোন সিঙ্গেল-ফাইল macOS বাইনারি*
+  - ⭐ [**`ClipHaven-macOS-All.zip`**](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.1/ClipHaven-macOS-All.zip) — *`FFmpeg` ও সব ডিপেন্ডেন্সিসহ সম্পূর্ণ macOS বান্ডেল*
+  - 📦 [**`ClipHaven-macOS`**](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.1/ClipHaven-macOS) — *স্ট্যান্ডঅ্যালোন সিঙ্গেল-ফাইল macOS বাইনারি*
 - **🤖 Android (64-bit ও 32-bit):**
-  - ⭐ [**`ClipHaven-Android-64bit.apk`**](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.0/ClipHaven-Android-64bit.apk) — *আধুনিক ৬৪-বিট Android ফোনের জন্য (`arm64-v8a`, প্রস্তাবিত)*
-  - 📱 [**`ClipHaven-Android-32bit.apk`**](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.0/ClipHaven-Android-32bit.apk) — *পুরনো ৩২-বিট Android ফোন ও টিভি বক্সের জন্য (`armeabi-v7a`)*
+  - ⭐ [**`ClipHaven-Android-64bit.apk`**](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.1/ClipHaven-Android-64bit.apk) — *আধুনিক ৬৪-বিট Android ফোনের জন্য (`arm64-v8a`, প্রস্তাবিত)*
+  - 📱 [**`ClipHaven-Android-32bit.apk`**](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.1/ClipHaven-Android-32bit.apk) — *পুরনো ৩২-বিট Android ফোন ও টিভি বক্সের জন্য (`armeabi-v7a`)*
 - **⚡ সোর্স কোড + লঞ্চার (`.bat`):**
-  - 🛠️ [**`ClipHaven-Source-Bat.zip`**](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.0/ClipHaven-Source-Bat.zip) — *এক-ক্লিকের `setup-and-run.bat` সহ হালকা সোর্স বান্ডেল*
+  - 🛠️ [**`ClipHaven-Source-Bat.zip`**](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.1/ClipHaven-Source-Bat.zip) — *এক-ক্লিকের `setup-and-run.bat` সহ হালকা সোর্স বান্ডেল*
 </details>
 
 <br />
 
 | প্ল্যাটফর্ম | অল-ইন-ওয়ান বান্ডেল (`-All.zip`) ⭐ | স্ট্যান্ডঅ্যালোন সিঙ্গেল অ্যাপ |
 | :--- | :--- | :--- |
-| **🪟 Windows** | [⬇️ `ClipHaven-Windows-All.zip`](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.0/ClipHaven-Windows-All.zip) | [⬇️ `ClipHaven-Windows.exe`](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.0/ClipHaven-Windows.exe) |
-| **🍎 macOS** | [⬇️ `ClipHaven-macOS-All.zip`](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.0/ClipHaven-macOS-All.zip) | [⬇️ `ClipHaven-macOS`](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.0/ClipHaven-macOS) |
-| **🐧 Linux (x64)** | [⬇️ `ClipHaven-Linux-x64-All.zip`](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.0/ClipHaven-Linux-x64-All.zip) | [⬇️ `ClipHaven-Linux-x64`](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.0/ClipHaven-Linux-x64) |
-| **🐧 Linux (ARM64)** | [⬇️ `ClipHaven-Linux-ARM64-All.zip`](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.0/ClipHaven-Linux-ARM64-All.zip) | [⬇️ `ClipHaven-Linux-ARM64`](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.0/ClipHaven-Linux-ARM64) |
-| **🤖 Android (64-bit)** | *(সম্পূর্ণ `.apk`-এর ভেতরেই যুক্ত)* | [⬇️ `ClipHaven-Android-64bit.apk`](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.0/ClipHaven-Android-64bit.apk) |
-| **🤖 Android (32-bit)** | *(সম্পূর্ণ `.apk`-এর ভেতরেই যুক্ত)* | [⬇️ `ClipHaven-Android-32bit.apk`](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.0/ClipHaven-Android-32bit.apk) |
-| **⚡ সোর্স + `.bat`** | [⬇️ `ClipHaven-Source-Bat.zip`](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.0/ClipHaven-Source-Bat.zip) | [📦 সব রিলিজ](https://github.com/AsadullahAlMunib/ClipHaven/releases/latest) |
+| **🪟 Windows** | [⬇️ `ClipHaven-Windows-All.zip`](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.1/ClipHaven-Windows-All.zip) | [⬇️ `ClipHaven-Windows.exe`](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.1/ClipHaven-Windows.exe) |
+| **🍎 macOS** | [⬇️ `ClipHaven-macOS-All.zip`](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.1/ClipHaven-macOS-All.zip) | [⬇️ `ClipHaven-macOS`](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.1/ClipHaven-macOS) |
+| **🐧 Linux (x64)** | [⬇️ `ClipHaven-Linux-x64-All.zip`](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.1/ClipHaven-Linux-x64-All.zip) | [⬇️ `ClipHaven-Linux-x64`](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.1/ClipHaven-Linux-x64) |
+| **🐧 Linux (ARM64)** | [⬇️ `ClipHaven-Linux-ARM64-All.zip`](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.1/ClipHaven-Linux-ARM64-All.zip) | [⬇️ `ClipHaven-Linux-ARM64`](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.1/ClipHaven-Linux-ARM64) |
+| **🤖 Android (64-bit)** | *(সম্পূর্ণ `.apk`-এর ভেতরেই যুক্ত)* | [⬇️ `ClipHaven-Android-64bit.apk`](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.1/ClipHaven-Android-64bit.apk) |
+| **🤖 Android (32-bit)** | *(সম্পূর্ণ `.apk`-এর ভেতরেই যুক্ত)* | [⬇️ `ClipHaven-Android-32bit.apk`](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.1/ClipHaven-Android-32bit.apk) |
+| **⚡ সোর্স + `.bat`** | [⬇️ `ClipHaven-Source-Bat.zip`](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.1/ClipHaven-Source-Bat.zip) | [📦 সব রিলিজ](https://github.com/AsadullahAlMunib/ClipHaven/releases/latest) |
 | **📦 npm CLI** | `npx @asadullahalmunib/cliphaven` | [🌐 npm প্যাকেজ](https://www.npmjs.com/package/@asadullahalmunib/cliphaven) |
 | **🐍 PyPI CLI** | `pipx run cliphaven` | [🌐 PyPI প্যাকেজ](https://pypi.org/project/cliphaven/) |
 
@@ -142,11 +141,11 @@ ClipHaven একটি আধুনিক, দ্রুতগতির ও ১�
 > 📖 ইন্টারঅ্যাক্টিভ ভিজ্যুয়াল গাইড দেখতে চান? ঘুরে আসুন [**অফিশিয়াল সেটআপ গাইড**](https://asadullahalmunib.github.io/ClipHaven/#install) থেকে।
 
 ### পদ্ধতি ১: অল-ইন-ওয়ান বান্ডেল (`-All.zip` — ⭐ ডেস্কটপের জন্য প্রস্তাবিত)
-1. [Release `v3.4.0`](https://github.com/AsadullahAlMunib/ClipHaven/releases/tag/v3.4.0) থেকে `ClipHaven-Windows-All.zip`, `ClipHaven-macOS-All.zip`, `ClipHaven-Linux-x64-All.zip`, অথবা `ClipHaven-Linux-ARM64-All.zip` ডাউনলোড করুন।
+1. [Release `v3.4.1`](https://github.com/AsadullahAlMunib/ClipHaven/releases/tag/v3.4.1) থেকে `ClipHaven-Windows-All.zip`, `ClipHaven-macOS-All.zip`, `ClipHaven-Linux-x64-All.zip`, অথবা `ClipHaven-Linux-ARM64-All.zip` ডাউনলোড করুন।
 2. আর্কাইভটি এক্সট্র্যাক্ট করে **`ClipHaven`** (Windows-এ `ClipHaven.exe`) চালু করুন। আপনার ব্রাউজারে স্বয়ংক্রিয়ভাবে `http://127.0.0.1:8765/` খুলে যাবে।
 
 ### পদ্ধতি ২: Android অ্যাপ (`ClipHaven-Android-64bit.apk` / `ClipHaven-Android-32bit.apk`)
-1. আধুনিক ৬৪-বিট ফোনের জন্য [`ClipHaven-Android-64bit.apk`](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.0/ClipHaven-Android-64bit.apk) অথবা পুরনো ৩২-বিট ডিভাইসের জন্য [`ClipHaven-Android-32bit.apk`](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.0/ClipHaven-Android-32bit.apk) ডাউনলোড করে ইনস্টল করুন।
+1. আধুনিক ৬৪-বিট ফোনের জন্য [`ClipHaven-Android-64bit.apk`](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.1/ClipHaven-Android-64bit.apk) অথবা পুরনো ৩২-বিট ডিভাইসের জন্য [`ClipHaven-Android-32bit.apk`](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.1/ClipHaven-Android-32bit.apk) ডাউনলোড করে ইনস্টল করুন।
 2. **ClipHaven** ওপেন করুন (অথবা YouTube, Facebook, Instagram, LinkedIn বা TikTok থেকে যেকোনো ভিডিও লিংক সরাসরি ClipHaven-এ Share করুন)।
 
 ### পদ্ধতি ৩: npm (`npx`) বা PyPI (`pipx`) দিয়ে চালান
@@ -197,7 +196,7 @@ cliphaven --no-update-check
 
 ### পদ্ধতি ৪: এক-ক্লিক স্ক্রিপ্ট (`setup-and-run.bat`)
 1. আপনার পিসিতে **"Add Python to PATH"** অপশনসহ **Python 3.10+** ইনস্টল করা আছে কি না নিশ্চিত করুন।
-2. [`ClipHaven-Source-Bat.zip`](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.0/ClipHaven-Source-Bat.zip) ডাউনলোড ও এক্সট্র্যাক্ট করুন (অথবা রিপোজিটরি ক্লোন করুন):
+2. [`ClipHaven-Source-Bat.zip`](https://github.com/AsadullahAlMunib/ClipHaven/releases/download/v3.4.1/ClipHaven-Source-Bat.zip) ডাউনলোড ও এক্সট্র্যাক্ট করুন (অথবা রিপোজিটরি ক্লোন করুন):
    ```bash
    git clone https://github.com/AsadullahAlMunib/ClipHaven.git
    cd ClipHaven
