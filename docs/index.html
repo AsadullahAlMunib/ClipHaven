@@ -12,8 +12,8 @@
   <meta property="og:title" content="ClipHaven Documentation — Official Guide" />
   <meta property="og:description" content="Catch, keep, and enjoy your clips — locally, safely, and effortlessly. 100% local, ad-free video &amp; audio downloader for Windows, macOS, Linux, and Android." />
   <meta property="og:url" content="https://github.com/AsadullahAlMunib/ClipHaven/" />
-  <meta property="og:image" content="https://raw.githubusercontent.com/AsadullahAlMunib/ClipHaven/refs/heads/main/logo.svg" />
-  <meta name="twitter:image" content="https://raw.githubusercontent.com/AsadullahAlMunib/ClipHaven/refs/heads/main/logo.svg" />
+  <meta property="og:image" content="https://raw.githubusercontent.com/AsadullahAlMunib/ClipHaven/refs/heads/main/docs/ClipHaven_Documentation_Video_Thumbnail_EN.jpeg" />
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/AsadullahAlMunib/ClipHaven/refs/heads/main/docs/ClipHaven_Documentation_Video_Thumbnail_EN.jpeg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="ClipHaven — 100% Local Video &amp; Audio Downloader" />
   <meta name="twitter:description" content="Ad-free, open-source video &amp; audio downloader with clip cutting, subtitle sync, and unlimited playlists for Desktop &amp; Android." />
@@ -404,7 +404,7 @@
                 <div class="rounded-2xl border border-slate-200/80 bg-slate-50/90 px-3 py-2.5 dark:border-slate-800 dark:bg-slate-800/50">
                   <div class="flex items-center gap-1.5 font-bold text-slate-900 dark:text-white">
                     <i class="fa-solid fa-boxes-stacked text-emerald-500 text-xs"></i>
-                    <span id="stat-assets">11 Builds</span>
+                    <span id="stat-assets">Builds</span>
                   </div>
                   <div class="mt-0.5 text-[11px] text-slate-500 dark:text-slate-400" data-i18n="stat3Lbl">Release Assets</div>
                 </div>
@@ -1091,7 +1091,6 @@
                 </button>
               </div>
             </div>
-          </div>
             <div class="flex items-center justify-between gap-2 rounded-xl bg-slate-950 px-4 py-3 font-mono text-xs text-slate-100 overflow-x-auto">
               <span>pip install cliphaven &amp;&amp; cliphaven --doctor</span>
               <button type="button" data-copy="pip install cliphaven &amp;&amp; cliphaven --doctor" class="copy-btn shrink-0 inline-flex items-center gap-1.5 rounded-lg bg-slate-800 px-2.5 py-1 text-[11px] font-sans font-semibold text-slate-200 hover:bg-brand-600">
@@ -1099,21 +1098,53 @@
                 <span>Copy</span>
               </button>
             </div>
-
-          <div id="tab-dev" class="os-panel mt-4 hidden space-y-3 text-xs sm:text-sm text-slate-600 dark:text-slate-300">
-            <p data-i18n="m4Desc">Commands to set up a virtual environment, run the local server, and execute the pytest suite:</p>
-            <div class="relative rounded-xl bg-slate-950 p-4 font-mono text-xs text-slate-100 overflow-x-auto">
-              <pre class="leading-relaxed">git clone https://github.com/AsadullahAlMunib/ClipHaven.git &amp;&amp; cd ClipHaven
-python3 -m venv .venv &amp;&amp; source .venv/bin/activate
-pip install --upgrade pip &amp;&amp; pip install -r requirements.txt pytest
-python server.py
-pytest -v</pre>
-              <button type="button" data-copy="git clone https://github.com/AsadullahAlMunib/ClipHaven.git && cd ClipHaven && python3 -m venv .venv && source .venv/bin/activate && pip install --upgrade pip && pip install -r requirements.txt pytest && python server.py" class="copy-btn absolute right-3 top-3 inline-flex items-center gap-1.5 rounded-lg bg-slate-800 px-2.5 py-1 text-[11px] font-sans font-semibold text-slate-200 hover:bg-brand-600">
-                <i class="fa-regular fa-copy"></i>
-                <span>Copy</span>
-              </button>
-            </div>
           </div>
+
+            <div id="tab-dev" class="os-panel mt-4 hidden space-y-3 text-xs sm:text-sm text-slate-600 dark:text-slate-300">
+              <p data-i18n="m4Desc">Commands to set up a virtual environment, run the local server, and execute the pytest suite:</p>
+            
+              <div class="space-y-2">
+                <div class="flex items-center justify-between gap-3 rounded-xl bg-slate-950 px-3.5 py-2.5 font-mono text-xs text-slate-100">
+                  <code class="min-w-0 flex-1 overflow-x-auto whitespace-nowrap py-0.5">git clone https://github.com/AsadullahAlMunib/ClipHaven.git &amp;&amp; cd ClipHaven</code>
+                  <button type="button" data-copy="git clone https://github.com/AsadullahAlMunib/ClipHaven.git && cd ClipHaven" class="copy-btn shrink-0 inline-flex items-center gap-1.5 rounded-lg bg-slate-800 px-2.5 py-1 text-[11px] font-sans font-semibold text-slate-200 hover:bg-brand-600">
+                    <i class="fa-regular fa-copy"></i>
+                    <span>Copy</span>
+                  </button>
+                </div>
+            
+                <div class="flex items-center justify-between gap-3 rounded-xl bg-slate-950 px-3.5 py-2.5 font-mono text-xs text-slate-100">
+                  <code class="min-w-0 flex-1 overflow-x-auto whitespace-nowrap py-0.5">python3 -m venv .venv &amp;&amp; source .venv/bin/activate</code>
+                  <button type="button" data-copy="python3 -m venv .venv && source .venv/bin/activate" class="copy-btn shrink-0 inline-flex items-center gap-1.5 rounded-lg bg-slate-800 px-2.5 py-1 text-[11px] font-sans font-semibold text-slate-200 hover:bg-brand-600">
+                    <i class="fa-regular fa-copy"></i>
+                    <span>Copy</span>
+                  </button>
+                </div>
+            
+                <div class="flex items-center justify-between gap-3 rounded-xl bg-slate-950 px-3.5 py-2.5 font-mono text-xs text-slate-100">
+                  <code class="min-w-0 flex-1 overflow-x-auto whitespace-nowrap py-0.5">pip install --upgrade pip &amp;&amp; pip install -r requirements.txt pytest</code>
+                  <button type="button" data-copy="pip install --upgrade pip && pip install -r requirements.txt pytest" class="copy-btn shrink-0 inline-flex items-center gap-1.5 rounded-lg bg-slate-800 px-2.5 py-1 text-[11px] font-sans font-semibold text-slate-200 hover:bg-brand-600">
+                    <i class="fa-regular fa-copy"></i>
+                    <span>Copy</span>
+                  </button>
+                </div>
+            
+                <div class="flex items-center justify-between gap-3 rounded-xl bg-slate-950 px-3.5 py-2.5 font-mono text-xs text-slate-100">
+                  <code class="min-w-0 flex-1 overflow-x-auto whitespace-nowrap py-0.5">python server.py</code>
+                  <button type="button" data-copy="python server.py" class="copy-btn shrink-0 inline-flex items-center gap-1.5 rounded-lg bg-slate-800 px-2.5 py-1 text-[11px] font-sans font-semibold text-slate-200 hover:bg-brand-600">
+                    <i class="fa-regular fa-copy"></i>
+                    <span>Copy</span>
+                  </button>
+                </div>
+            
+                <div class="flex items-center justify-between gap-3 rounded-xl bg-slate-950 px-3.5 py-2.5 font-mono text-xs text-slate-100">
+                  <code class="min-w-0 flex-1 overflow-x-auto whitespace-nowrap py-0.5">pytest -v</code>
+                  <button type="button" data-copy="pytest -v" class="copy-btn shrink-0 inline-flex items-center gap-1.5 rounded-lg bg-slate-800 px-2.5 py-1 text-[11px] font-sans font-semibold text-slate-200 hover:bg-brand-600">
+                    <i class="fa-regular fa-copy"></i>
+                    <span>Copy</span>
+                  </button>
+                </div>
+              </div>
+            </div>
         </div>
       </section>
 
@@ -1736,7 +1767,7 @@ pytest -v</pre>
       }
     };
 
-    // Detect initial Language & Theme
+    // Detect initial Language & Theme 
     let currentLang = 'en';
     let currentTheme = document.documentElement.classList.contains('dark') ? 'dark' : 'light';
     let renderedVideoLang = null;
@@ -1904,13 +1935,35 @@ pytest -v</pre>
     }
 
     async function fetchNpmDownloads() {
-      try {
-        const r = await fetch('https://api.npmjs.org/downloads/point/2020-01-01:2035-12-31/%40asadullahalmunib%2Fcliphaven');
-        if (r.ok) {
-          const d = await r.json();
-          if (typeof d.downloads === 'number') return d.downloads;
-        }
-      } catch (_) {}
+        try {
+          const pkg = '%40asadullahalmunib%2Fcliphaven';
+          const fmt = (dt) => dt.toISOString().slice(0, 10);
+          let cursor = new Date('2026-10-01T00:00:00Z');
+          const now = new Date();
+          let total = 0;
+          let gotAny = false;
+    
+          while (cursor <= now) {
+            const chunkEnd = new Date(cursor);
+            chunkEnd.setUTCDate(chunkEnd.getUTCDate() + 180);
+            if (chunkEnd > now) chunkEnd.setTime(now.getTime());
+    
+            const r = await fetch(`https://api.npmjs.org/downloads/range/${fmt(cursor)}:${fmt(chunkEnd)}/${pkg}`);
+            if (r.ok) {
+              const d = await r.json();
+              if (Array.isArray(d.downloads)) {
+                gotAny = true;
+                total += d.downloads.reduce((sum, item) => sum + (Number(item.downloads) || 0), 0);
+              }
+            }
+    
+            cursor = new Date(chunkEnd);
+            cursor.setUTCDate(cursor.getUTCDate() + 1);
+          }
+    
+          if (gotAny) return total;
+        } catch (_) {}
+
       try {
         const s = await fetch('https://img.shields.io/npm/dt/%40asadullahalmunib%2Fcliphaven.json');
         if (s.ok) {
@@ -1931,21 +1984,17 @@ pytest -v</pre>
           if (parsed !== null) return parsed;
         }
       } catch (_) {}
-      try {
-        const r = await fetch('https://pypistats.org/api/packages/cliphaven/recent');
-        if (r.ok) {
-          const d = await r.json();
-          if (d && d.data && typeof d.data.last_month === 'number') return d.data.last_month;
-        }
-      } catch (_) {}
-      try {
-        const s = await fetch('https://img.shields.io/pypi/dm/cliphaven.json');
-        if (s.ok) {
-          const j = await s.json();
-          const parsed = parseCompactCount(j.message);
-          if (parsed !== null) return parsed;
-        }
-      } catch (_) {}
+        try {
+          const r = await fetch('https://pypistats.org/api/packages/cliphaven/overall');
+          if (r.ok) {
+            const d = await r.json();
+            if (d && Array.isArray(d.data) && d.data.length > 0) {
+              const filtered = d.data.filter(row => row.category === 'without_mirrors');
+              const rows = filtered.length > 0 ? filtered : d.data;
+              return rows.reduce((sum, row) => sum + (Number(row.downloads) || 0), 0);
+            }
+          }
+        } catch (_) {}
       return null;
     }
 
@@ -1997,6 +2046,7 @@ pytest -v</pre>
           const assetMap = {};
           rel.assets.forEach(a => { assetMap[a.name] = a; });
           document.querySelectorAll('a[data-asset]').forEach(link => {
+            const totals = (stats && stats.assetTotals) ? stats.assetTotals : {};
             const name = link.getAttribute('data-asset');
             const found = assetMap[name];
             if (found && found.browser_download_url) {
@@ -2009,10 +2059,11 @@ pytest -v</pre>
                 mainSpan.className = 'asset-size-main';
                 mainSpan.textContent = mb + 'MB';
                 sizeEl.appendChild(mainSpan);
-                if (typeof found.download_count === 'number' && found.download_count > 0) {
+                const totalAssetDl = typeof totals[name] === 'number' ? totals[name] : (Number(found.download_count) || 0);
+                if (totalAssetDl > 0) {
                   const dlSpan = document.createElement('span');
                   dlSpan.className = 'asset-size-dl';
-                  dlSpan.textContent = formatCompactCount(found.download_count) + '↓';
+                  dlSpan.textContent = formatCompactCount(totalAssetDl) + '↓';
                   sizeEl.appendChild(dlSpan);
                 }
               }
@@ -2057,6 +2108,7 @@ pytest -v</pre>
         const pubTagRe = /^[vV]\d+\.\d+\.\d+(?:[-+].*)?$/;
         let rel = null;
         let ghDownloads = null;
+        const assetTotals = {};
 
         if (Array.isArray(allReleases) && allReleases.length > 0) {
           rel = allReleases.find(r => !r.draft && !r.prerelease && pubTagRe.test(String(r.tag_name || '').trim()))
@@ -2064,8 +2116,12 @@ pytest -v</pre>
             || allReleases[0];
           ghDownloads = allReleases.reduce((sum, r) => {
             if (!Array.isArray(r.assets)) return sum;
-            return sum + r.assets.reduce((aSum, a) => aSum + (Number(a.download_count) || 0), 0);
-          }, 0);
+            return sum + r.assets.reduce((aSum, a) => {
+              const cnt = Number(a.download_count) || 0;
+              if (a && a.name) assetTotals[a.name] = (assetTotals[a.name] || 0) + cnt;
+              return aSum + cnt;
+            }, 0);
+        }, 0);
         } else {
           try {
             const latestRes = await fetch('https://api.github.com/repos/AsadullahAlMunib/ClipHaven/releases/latest', { headers: { Accept: 'application/vnd.github+json' } });
@@ -2081,7 +2137,8 @@ pytest -v</pre>
         const stats = {
           github: ghDownloads,
           npm: npmOut.status === 'fulfilled' ? npmOut.value : null,
-          pypi: pypiOut.status === 'fulfilled' ? pypiOut.value : null
+          pypi: pypiOut.status === 'fulfilled' ? pypiOut.value : null,
+          assetTotals
         };
 
         applyGitHubData(repo, rel, stats);
@@ -2270,32 +2327,5 @@ pytest -v</pre>
     applyLang(currentLang);
     syncFromGitHub();
   </script>
-    <script>
-      (function () {
-        const osBtn = document.getElementById("smart-os-dl-btn");
-        const osLbl = document.getElementById("smart-os-label");
-        const osIcon = document.getElementById("smart-os-icon");
-        if (!osBtn || !osLbl || !osIcon) return;
-        const ua = navigator.userAgent || "";
-        const base = "https://github.com/AsadullahAlMunib/ClipHaven/releases/latest/download/";
-        if (/Android/i.test(ua)) {
-          osBtn.href = "#downloads";
-          osIcon.className = "fa-brands fa-android";
-          osLbl.textContent = "Download for Android";
-        } else if (/Win/i.test(ua)) {
-          osBtn.href = base + "ClipHaven-Windows-All.zip";
-          osIcon.className = "fa-brands fa-windows";
-          osLbl.textContent = "Download for Windows";
-        } else if (/Mac/i.test(ua)) {
-          osBtn.href = base + "ClipHaven-macOS-All.zip";
-          osIcon.className = "fa-brands fa-apple";
-          osLbl.textContent = "Download for macOS";
-        } else if (/Linux/i.test(ua)) {
-          osBtn.href = base + "ClipHaven-Linux-x64-All.zip";
-          osIcon.className = "fa-brands fa-linux";
-          osLbl.textContent = "Download for Linux";
-        }
-      })();
-    </script>
   </body>
 </html>
