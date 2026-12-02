@@ -11,7 +11,7 @@ const { spawn, spawnSync } = require("child_process");
 
 const PKG_ROOT = path.resolve(__dirname, "..");
 const pkg = JSON.parse(fs.readFileSync(path.join(PKG_ROOT, "package.json"), "utf8"));
-const VERSION = pkg.version || "3.4.0";
+const VERSION = pkg.version || "3.4.1";
 const REPO = "AsadullahAlMunib/ClipHaven";
 const HOME_DATA_DIR = path.join(os.homedir(), ".cliphaven");
 
