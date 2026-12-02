@@ -176,11 +176,11 @@ def generate_all(ico_out: Path | None = None, png_out: Path | None = None):
     android_res = ROOT / "android" / "app" / "src" / "main" / "res"
     if android_res.parent.exists():
         mipmaps = {
-            "mipmap-mdpi": 48,
-            "mipmap-hdpi": 72,
-            "mipmap-xhdpi": 96,
-            "mipmap-xxhdpi": 144,
-            "mipmap-xxxhdpi": 192,
+            "mipmap-mdpi": 96,
+            "mipmap-hdpi": 144,
+            "mipmap-xhdpi": 192,
+            "mipmap-xxhdpi": 288,
+            "mipmap-xxxhdpi": 512,
         }
         for folder, px in mipmaps.items():
             d = android_res / folder
