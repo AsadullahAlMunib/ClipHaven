@@ -59,9 +59,9 @@ def test_parse_timestamp():
     assert server.validate_playlist_items("") == ""
     assert server.validate_playlist_items("1, 3, 5-8") == "1,3,5-8"
     assert server.validate_playlist_items("1;rm -rf") is None
-    assert server.is_newer_version("3.5.0", "3.4.0") is True
-    assert server.is_newer_version("3.4.0", "3.4.0") is False
-    assert server.is_newer_version("3.2.3", "3.4.0") is False
+    assert server.is_newer_version("3.5.0", "3.4.1") is True
+    assert server.is_newer_version("3.4.1", "3.4.1") is False
+    assert server.is_newer_version("3.2.3", "3.4.1") is False
 
 
 def test_trim_and_shift_subtitle_text_and_file(tmp_path):
@@ -149,7 +149,7 @@ def test_config_logo_and_validation_endpoints(tmp_path):
             assert resp.status == 200
             data = json.loads(resp.read().decode("utf-8"))
             assert data["ok"] is True
-            assert data["version"] == "3.4.0"
+            assert data["version"] == "3.4.1"
             assert "default_folder" in data
             assert "ffmpeg" in data
 
@@ -382,7 +382,7 @@ def test_youtube_playlist_recursive_parser():
 
 def test_public_release_tag_filter():
     assert server.extract_public_release_version("v3.3.4") == "3.3.4"
-    assert server.extract_public_release_version("V3.4.0") == "3.4.0"
+    assert server.extract_public_release_version("V3.4.1") == "3.4.1"
     assert server.extract_public_release_version("v3.3.4-beta") == "3.3.4"
     assert server.extract_public_release_version("v3.3.4-rc.1") == "3.3.4"
     assert server.extract_public_release_version("tv.3.3.4") is None
