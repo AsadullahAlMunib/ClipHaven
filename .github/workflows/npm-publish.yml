@@ -6,9 +6,9 @@ on:
   workflow_dispatch:
     inputs:
       tag_name:
-        description: "Stable release tag to publish (e.g. v3.4.0)"
+        description: "Stable release tag to publish (e.g. v3.4.1)"
         required: true
-        default: "v3.4.0"
+        default: "v3.4.1"
 
 permissions:
   contents: read
@@ -60,7 +60,7 @@ jobs:
             fs.writeFileSync("package.json", JSON.stringify(p, null, 2) + "\n");
           }
           const replacements = [
-            ['src="logo.svg"', 'src="https://raw.githubusercontent.com/AsadullahAlMunib/ClipHaven/01500b38644252dd074a47951638ef0edfe8271d/logo.svg"'],
+            ['src="logo.svg"', 'src="https://raw.githubusercontent.com/AsadullahAlMunib/ClipHaven/refs/heads/main/logo.svg"'],
             ['src="docs/ClipHaven_Documentation_Video_Thumbnail_EN.jpeg"', 'src="https://raw.githubusercontent.com/AsadullahAlMunib/ClipHaven/refs/heads/main/docs/ClipHaven_Documentation_Video_Thumbnail_EN.jpeg"'],
             ['src="docs/ClipHaven_Documentation_Video_Thumbnail_BN.jpeg"', 'src="https://raw.githubusercontent.com/AsadullahAlMunib/ClipHaven/refs/heads/main/docs/ClipHaven_Documentation_Video_Thumbnail_BN.jpeg"'],
             ['(README_BN.md)', '(https://github.com/AsadullahAlMunib/ClipHaven/blob/main/README_BN.md)'],
